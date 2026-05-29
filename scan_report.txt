@@ -1,0 +1,35 @@
+=======================================================
+NETWORK SCAN REPORT
+Target : 10.119.189.0/24
+Date   : 2026-05-29 15:21:05.882823
+=======================================================
+
+
+[Device] 10.119.189.192
+----------------------------------------
+  Port    : 135
+  Service : msrpc
+  State   : open
+  Risk    : No known risk
+
+  Port    : 139
+  Service : netbios-ssn
+  State   : open
+  Risk    : No known risk
+
+  Port    : 445
+  Service : microsoft-ds
+  State   : open
+  Risk    : No known risk
+
+
+[Device] 10.119.189.253
+----------------------------------------
+  Port    : 53
+  Service : domain
+  State   : open
+  Risk    : No known risk
+
+=======================================================
+Total Open Ports Found: 4
+=======================================================
